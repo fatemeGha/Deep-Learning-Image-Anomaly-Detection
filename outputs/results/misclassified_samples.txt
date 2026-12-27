@@ -1,0 +1,8 @@
+False Anomaly:
+Test index: 1165
+Reconstruction error: 0.01654154
+
+False Normal:
+Test index: 46
+Actual label: 3
+Reconstruction error: 0.00826951

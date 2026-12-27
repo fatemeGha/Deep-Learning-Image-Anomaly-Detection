@@ -1,0 +1,12 @@
+Bottleneck Comparison
+
+Trouser:
+Model 32 Error: 0.00233261
+Model 8 Error: 0.00436585
+
+Bag:
+Model 32 Error: 0.07718685
+Model 8 Error: 0.13355744
+
+Error Difference - Model 32: 0.07485424
+Error Difference - Model 8: 0.12919158
