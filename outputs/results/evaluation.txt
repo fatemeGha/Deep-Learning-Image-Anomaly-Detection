@@ -1,10 +1,10 @@
-Threshold: 0.01194151
+Threshold: 0.01223280
 Confusion Matrix:
-[[ 962   38]
- [ 598 8402]]
+[[ 965   35]
+ [ 589 8411]]
               precision    recall  f1-score   support
 
-      Normal       0.62      0.96      0.75      1000
+      Normal       0.62      0.96      0.76      1000
      Anomaly       1.00      0.93      0.96      9000
 
     accuracy                           0.94     10000
